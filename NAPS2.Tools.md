@@ -1,4 +1,4 @@
-NAPS2 provides a set of command-line tools that builds on top of the dotnet CLI. These provides functions for building, testing, packaging, verification, etc.
+NAPS2 provides a set of command-line tools that builds on top of the [dotnet CLI](https://learn.microsoft.com/en-us/dotnet/core/tools/). These provides functions for building, testing, packaging, verification, etc.
 
 ## How to run
 
