@@ -1,1 +1,1 @@
-Welcome to the NAPS2 wiki!
+This wiki contains information for NAPS2 development. For general help with NAPS2, check out the [support pages](https://www.naps2.com/support).
