@@ -27,4 +27,4 @@ To build NAPS2 installer packages, you will need:
 #### Linux
 - [flatpak-builder and the Freedesktop SDK](https://docs.flatpak.org/en/latest/first-build.html)
 
-Once you have the necessary prerequisites, have a look at the [NAPS2.Tools](https://github.com/cyanfish/naps2/wiki/NAPS2.Tools), specifically the `n2 pkg` command.
+Once you have the necessary prerequisites, have a look at [NAPS2.Tools](https://github.com/cyanfish/naps2/wiki/NAPS2.Tools), specifically the `n2 pkg` command.
