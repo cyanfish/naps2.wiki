@@ -31,13 +31,14 @@ Once you have the necessary prerequisites, have a look at [NAPS2.Tools](https://
 
 ## Build Configurations
 
-The NAPS2 solution has the following build configurations. You may get build errors if you use the wrong one, although such errors should generally be fine to ignore.
+The NAPS2 solution has the following build configurations. You may get build errors if you don't use the platform-specific builds, though you can ignore those errors.
 
 - Debug - Debug with most localized resources disabled for faster compiling.
 - DebugLang - Debug with full localization.
 - Debug-Windows - Debug with only projects needed for Windows.
 - Debug-Linux - Debug with only projects needed for Linux.
 - Debug-Mac - Debug with only projects needed for Mac.
-- Release - For the .exe and non-Windows production builds.
-- Release-Msi - For the .msi production build.
-- Release-Zip - For the .zip production build.
+- Release - For the Windows .exe and Mac production builds.
+- Release-Linux - For the Linux production build.
+- Release-Msi - For the Windows .msi production build.
+- Release-Zip - For the Windows .zip production build.
