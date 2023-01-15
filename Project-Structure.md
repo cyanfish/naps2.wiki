@@ -5,7 +5,7 @@ The NAPS2 solution has a number of projects:
 - `NAPS2.Lib` projects are specific to the NAPS2 desktop application. The main Lib project has most of the NAPS2 desktop code while subprojects (WinForms, Mac, Gtk) have platform-specific code.
 - `NAPS2.App` projects generate actual executables for NAPS2 applications. Note that Mac and Gtk executables are multi-purpose (i.e. they can operate in desktop, console, or worker mode) while WinForms has separate .Console and .Worker executables.
 - `NAPS2.Setup` contains installer configuration files and other files that don't have anywhere else to go.
-- `NAPS2.Tools` provides a command-line tool "n2" for various development tasks (e.g. packaging) and isn't otherwise distributed. See [doc](https://github.com/cyanfish/naps2/tree/master/NAPS2.Tools).
+- `NAPS2.Tools` provides a command-line tool "n2" for various development tasks (e.g. packaging) and isn't otherwise distributed. See [doc](https://github.com/cyanfish/naps2/wiki/NAPS2.Tools).
 
 And test projects:
 
