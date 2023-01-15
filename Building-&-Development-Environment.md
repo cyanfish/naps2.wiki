@@ -28,3 +28,16 @@ To build NAPS2 installer packages, you will need:
 - [flatpak-builder and the Freedesktop SDK](https://docs.flatpak.org/en/latest/first-build.html)
 
 Once you have the necessary prerequisites, have a look at [NAPS2.Tools](https://github.com/cyanfish/naps2/wiki/NAPS2.Tools), specifically the `n2 pkg` command.
+
+## Build Configurations
+
+The NAPS2 solution has the following build configurations:
+
+- Debug - Debug with most localized resources disabled for faster compiling.
+- DebugLang - Debug with full localization.
+- Debug-Windows - Debug with only projects needed for Windows.
+- Debug-Linux - Debug with only projects needed for Linux.
+- Debug-Mac - Debug with only projects needed for Mac.
+- Release - For the .exe and non-Windows production builds.
+- Release-Msi - For the .msi production build.
+- Release-Zip - For the .zip production build.
