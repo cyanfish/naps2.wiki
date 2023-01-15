@@ -31,7 +31,7 @@ Once you have the necessary prerequisites, have a look at [NAPS2.Tools](https://
 
 ## Build Configurations
 
-The NAPS2 solution has the following build configurations:
+The NAPS2 solution has the following build configurations. You may get build errors if you use the wrong one, although such errors should generally be fine to ignore.
 
 - Debug - Debug with most localized resources disabled for faster compiling.
 - DebugLang - Debug with full localization.
