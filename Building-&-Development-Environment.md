@@ -1,3 +1,5 @@
+# Getting Started
+
 You can open the NAPS2 solution with:
 - [Visual Studio 2022 Community](https://visualstudio.microsoft.com/downloads/)
 - [Rider](https://www.jetbrains.com/rider/)
